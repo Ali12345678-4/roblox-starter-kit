@@ -49,7 +49,10 @@ I may use the notes and the assets in my own Roblox games, also in paid ones. I 
 
 It holds more than 1,300 Roblox notes, plus models, materials, skies, animations and effects. It is the work of LihFolk, Copyright (c) 2026, and is uploaded here unchanged with LihFolk's permission. The [original is here](https://github.com/lihfolk-cy/v2-vault). You may use the assets in your own games. LihFolk's licence still applies to you: do not sell the assets, upload them again or claim them as your own.
 
-### 2. Use it with Claude Code
+### 2. Get LihFolk's extra skills and packs
+**[Open the download page](https://github.com/Ali12345678-4/roblox-starter-kit/releases/tag/lihfolk-discord-packs)**. It has 11 zips that LihFolk posted on Discord: animated fish, stud voxel models, treadmills, a pull-up bar pack, combat animation, four sets for UI and thumbnails, and the older Vault V1. Take only the ones you need. They are also LihFolk's work, uploaded unchanged with permission, and the same rules apply. Try each one in a blank test place first.
+
+### 3. Use it with Claude Code
 Type these in Claude Code, one after another:
 
 ```
@@ -60,6 +63,8 @@ Type these in Claude Code, one after another:
 
 ## What is in this repository
 - `Notes/`: strategies collected from TikTok tutorials about retention, engagement, maps, UI, effects, lag, marketing and money. Each one links to the original video. Open `TikTok Tutorials - Start Here.md` first. There is also a build checklist and a release checklist.
+- `Notes/Creator Hub/`: short notes about effects, animations, models and UI that people showed on Discord. Codes such as `roblox-20261224-...` are names in our own library, so use the links file below to find the originals.
+- `Links/References by other creators.md`: links to the original posts of clips and pictures by other people. The files are not copied here, because they belong to the people who made them.
 - `Assets/Nightfall Pyre/`: our own purple flame effect. Use a blank test place: import `NightfallPyre.rbxm` into ServerStorage, then run the text of `install.luau` once in the command bar. It builds a test arena, removes the Baseplate and changes the lighting. The scripts are in `source/`.
 
 **[Download this repository as a zip](https://codeload.github.com/Ali12345678-4/roblox-starter-kit/zip/refs/heads/main)** (about 23 MB), or press the green **Code** button and choose **Download ZIP**.
