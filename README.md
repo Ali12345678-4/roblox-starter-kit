@@ -60,4 +60,4 @@ Type these in Claude Code, one after another:
 - `Notes/`: strategies collected from TikTok tutorials about retention, engagement, maps, UI, effects, lag, marketing and money. Each one links to the original video. Open `TikTok Tutorials - Start Here.md` first. There is also a build checklist and a release checklist.
 - `Assets/Nightfall Pyre/`: our own purple flame effect. Use a blank test place: import `NightfallPyre.rbxm` into ServerStorage, then run the text of `install.luau` once in the command bar. It builds a test arena, removes the Baseplate and changes the lighting. The scripts are in `source/`.
 
-To download this repository, press the green **Code** button and choose **Download ZIP**.
+**[Download this repository as a zip](https://codeload.github.com/Ali12345678-4/roblox-starter-kit/zip/refs/heads/main)** (about 23 MB), or press the green **Code** button and choose **Download ZIP**.
